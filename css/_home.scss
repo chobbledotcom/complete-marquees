@@ -43,6 +43,43 @@
   }
 }
 
+// Block sections default to 96px top and bottom, which leaves 192px between
+// stacked sections: the foot of the page read much looser than the hero and
+// service cards above it. Tighten the whole block stack so the page keeps the
+// same rhythm to the bottom.
+.home .home-blocks > section {
+  padding-block: 48px;
+}
+
+// The photo band supplies its own contrast; section padding would only add air
+// above and below it. The template already removes it with :has(); repeat it
+// at higher specificity so this stack's padding rule cannot override it.
+.home .home-blocks > section:has(> .image-background) {
+  padding-block: 0;
+}
+
+// The assault-course photo is a supporting band, not a second hero: wide
+// enough to show the whole unit, shallow enough to stay compact under the
+// gallery, and closer to square on phones where the same source crops from
+// the sides.
+.home .home-blocks .image-background::after {
+  padding-top: 33.33%;
+
+  @media (max-width: 768px) {
+    padding-top: 62%;
+  }
+}
+
+// The template's tint stops at 55%, which leaves white copy thin over the
+// bright camo panels. Darken it further on the homepage only.
+.home .home-blocks .image-background.tinted::before {
+  background: linear-gradient(
+    180deg,
+    rgb(10 8 6 / 55%) 0%,
+    rgb(10 8 6 / 70%) 100%
+  );
+}
+
 // "Powered by Chobble Web Design" footer credit. The legacy WordPress
 // stylesheet (head.html) sets a global `a { color: #fff }`, which is
 // invisible on the white footer — the credit only renders on the homepage,

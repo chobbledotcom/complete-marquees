@@ -281,10 +281,25 @@ const locationHeading = (fm) => {
   return m ? m[1].trim() : (fm.breadcrumb_name ?? "");
 };
 
+// The homepage's h1 is the hero title in _data/homepage.json, not a markdown
+// heading: the home layout renders the hero include before the blocks.
+let homepageHeading;
+const homepageTitle = () => {
+  if (homepageHeading === undefined) {
+    try {
+      const data = JSON.parse(readFileSync(path("_data/homepage.json"), "utf8"));
+      homepageHeading = String(data?.hero?.title ?? "").trim();
+    } catch {
+      homepageHeading = "";
+    }
+  }
+  return homepageHeading;
+};
+
 const headingOf = (pageType, fm) => {
   if (pageType === "location") return locationHeading(fm);
   if (pageType === "service") return fm.header_text || fm.title || "";
-  if (pageType === "home") return "";
+  if (pageType === "home") return homepageTitle();
   return fm.header_text || "";
 };
 
@@ -545,6 +560,8 @@ const checkHeading = (x) => {
         ];
   }
   if (x.h1Count === 1) return ["PASS", 1, "exactly one h1 in the markdown"];
+  if (x.pageType === "home" && x.heading)
+    return ["PASS", 1, `h1 from the homepage hero: "${x.heading}"`];
   if (x.h1Count === 0)
     return ["FAIL", 0, "no h1 (# heading) in the markdown body"];
   return ["WARN", 0.5, `${x.h1Count} h1s in the markdown body`];
