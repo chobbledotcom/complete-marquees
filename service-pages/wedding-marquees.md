@@ -9,7 +9,7 @@ breadcrumb_name: "Wedding Marquee Hire"
 og_image: "https://www.completemarquees.co.uk/wp-content/uploads/2016/06/ivy_garlands.jpg"
 thumbnail_url: "https://www.completemarquees.co.uk/wp-content/uploads/2016/07/party-marquee-polaroid-1-300x242.png"
 date_published: "2016-07-04T09:12:18+00:00"
-date_modified: "2026-04-04T17:06:34+00:00"
+date_modified: "2026-12-09T00:00:00+00:00"
 reading_time: "2 minutes"
 body_class: "wp-singular page-template-default page page-id-88 wp-theme-complete-marquees"
 blocks:
@@ -36,7 +36,7 @@ blocks:
 
       Our Capri marquees come in four sizes, from a 20 by 20 foot setup that seats about 20 through to a 28 by 58 foot one that seats 120 or more. For a wedding we often link two or more together, so the ceremony can sit in one section and the reception in the next, or you can cover an awkward L-shaped lawn. The [Capri marquee hire page](/capri-marquee-hire/) shows the sizes and how the linking works.
 
-      Every marquee comes with half-clear, half-solid side walls as standard. On a warm day we can open them up so the garden is part of the room, and if the weather turns we close them down and the reception carries on. We also supply flooring, a dance floor, lighting, tables, chairs and staging, and we'll go through the [packages and prices](/packages/) with you so you know what your date comes to before you commit.
+      Every marquee comes with half-clear, half-solid side walls as standard. On a warm day we can open them up so the garden is part of the room, and if the weather turns we close them down and the reception carries on. We also supply flooring, a dance floor, lighting, tables, chairs and staging, and we'll go through the [packages and prices](/packages/) with you so you know what your date comes to before you commit. Seated wedding packages start at £785 for 40 guests, with the marquee, flooring, tables, chairs and six uplighters included.
 
       ### The practical side
 
@@ -65,6 +65,8 @@ blocks:
       The Capri marquees are modern in style, with clean lines and none of the striped canvas you get with older marquees. We can add ivy garlands and archway lighting over the entrance, which works well for a wedding photo corner or over the top table. If you want to see a finished setup before you book, just ask and we'll point you at a recent install near you.
 
       Because the Capri marquees link together, one setup can hold the ceremony and the reception, or stretch to cover a bigger garden.
+
+      Hodds Farm Events, a wedding venue in Old Basing, Hampshire, credits the marquees at its weddings to us in its own venue gallery. The reviews on our [testimonials page](/client-testimonials/) are from customers who hired us for parties and family events, and the same crew and kit turn out for weddings.
   - type: cta
     content: |
       To avoid disappointment, check your dates with us as soon as you can. Call us on 01428 751 745 or fill in the enquiry form and we'll get straight back to you.
