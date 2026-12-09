@@ -9,7 +9,7 @@ breadcrumb_name: "Our Marquees"
 og_image: "https://www.completemarquees.co.uk/wp-content/uploads/2017/05/capri-spring.jpg"
 thumbnail_url: "https://www.completemarquees.co.uk/wp-content/uploads/2017/05/capri-spring.jpg"
 date_published: "2016-06-29T14:54:54+00:00"
-date_modified: "2026-04-04T16:29:53+00:00"
+date_modified: "2026-12-09T00:00:00+00:00"
 reading_time: "2 minutes"
 body_class: "wp-singular page-template-default page page-id-37 wp-theme-complete-marquees"
 nav_current: "marquees"
@@ -23,11 +23,11 @@ blocks:
     content: |
       ## Our Gallery
 
-      These photos are real installs, taken at events we set up ourselves across Hampshire, Surrey and West Sussex. They show the Capri and Pagoda marquees we hire out, the linking we use to cover awkward or oversized spaces, and the way a marquee looks once the lighting, flooring and dance floor are in.
+      We've been hiring out Capri and Pagoda marquees since 2002, and these photos are real installs from events we set up ourselves across Hampshire, Surrey and West Sussex. They show the marquees we hire out, the linking we use to cover awkward or oversized spaces, and the way a marquee looks once the lighting, flooring and dance floor are in.
 
-      A Capri is a modern-looking marquee with a curved frame and a centre pole, and they come in four sizes, from 20 by 20 feet up to 28 by 58 feet. The smallest seats around 20 people, the biggest seats 120 or more, so we cover everything from a small garden party to a full wedding breakfast. Every marquee comes with half-clear, half-solid side walls as standard, which you can open up in warm weather or keep shut if the weather turns.
+      A Capri is a modern-looking marquee with a curved frame and a centre pole, and they come in four sizes, from 20 by 20 feet up to 28 by 58 feet. Each arch peaks at around seven to eight feet and the centre pole stands about sixteen feet, so the space stays usable right out to the sides. The smallest seats around 20 people, the biggest seats 120 or more, so we cover everything from a small garden party to a full wedding breakfast. Every marquee comes with half-clear, half-solid side walls as standard, which you can open up in warm weather or keep shut if the weather turns.
 
-      We can link Capri marquees together to make one bigger space, and that's how we handle events where a single marquee isn't enough. You'll see several examples in the photos below. The Pagoda is our standalone option, often used as an entrance to a larger marquee or on its own.
+      We can link Capri marquees together to make one bigger space, and that's how we handle events where a single marquee isn't enough. You'll see several examples in the photos below. The Pagoda is our standalone option, often used as an entrance to a larger marquee or on its own. The same rules apply to every one of them: they need flat grass with no trees, bushes or hedges through the footprint, we can't attach them to a building, and nothing goes up in stormy weather.
 
       If you're sizing up your own event, our [sizes and prices](/sizes-prices/) page lists every footprint and what it seats, and our [packages](/packages/) page shows what each hire includes. We also hire out for weddings, parties and corporate days, so the [wedding marquee hire](/wedding-marquees/) page shows how the bigger setups come together.
   - type: gallery
@@ -138,6 +138,10 @@ blocks:
       As you browse, you'll see different layouts, lighting styles and configurations, and most of them are at venues we've worked before. That should help you see how your own event could look, whether you want a clean setup for a corporate day or a more relaxed space for a garden party.
 
       Every event is different, so we talk through your space, guest numbers and what you want to do with the day before we suggest a layout. We deliver, install and take down the kit ourselves, so it goes up properly and comes back in good order. If you need entertainment as well as shelter, our sister company Monster Event Hire ([monstereventhire.co.uk](https://www.monstereventhire.co.uk)) covers photo booths, inflatables and more, and it's the same team.
+
+      ### Dressing the inside
+
+      Ivy garlands run from £250 a marquee and an ivy archway with lighting from £450, both fitted by our crew. Uplighters are from £95 a marquee in colour or white, and there are fairy lights for after dark. If you're bringing your own decorations, fix them with string, because tape and staples damage the marquee, and give crepe paper a miss, it stains.
 
       Johan sent this back after hiring one: "Thank you very much for letting us hire the Capri Marquee! It was so much fun and everyone had a good time!"
 
