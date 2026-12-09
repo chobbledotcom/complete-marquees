@@ -35,15 +35,11 @@
   --color-link-hover: #398132;
   --color-tint: #ddf1db; // pale-green badge / highlight backgrounds
 
-  // --- Brand secondary (orange): accents & gradients ---
+  // --- Brand secondary (orange): buttons and accents ---
   --color-secondary: #f37321;
 
   // --- Hover wash ---
   --color-hover-bg: rgb(0 0 0 / 5%);
-
-  // --- Call-to-action gradient: brand green -> orange ---
-  --color-gradient-start: rgba(81, 184, 72, 0.18);
-  --color-gradient-end: rgba(243, 115, 33, 0.18);
 
   // --- Typography (fonts loaded via @font-face in the WordPress head) ---
   --font-family-body: "ek_muktaregular", "Helvetica Neue", Arial, sans-serif;
@@ -65,7 +61,7 @@
   --font-size-5xl: 6.4rem; // 64px
 
   // --- Shape ---
-  --border-radius: 4px;
+  --border-radius: 0;
 
   // --- Links underlined, matching the site ---
   --link-decoration: underline;
@@ -73,6 +69,71 @@
   --link-decoration-style: solid;
 }
 
+// Both the WP export and the block library hard-code radii independently of
+// the token. Square the site's surfaces without changing native radio controls.
+body :where(:not(input[type="radio"])) {
+  border-radius: 0 !important;
+}
+
+// One treatment for the newer enquiry blocks and the older sidebar/area CTAs.
+// Multiply keeps white copy legible even over the lightest marquee canvas;
+// the same charcoal is a solid fallback if the photograph cannot load.
+.design-system .cta,
+body .dissapointment,
+body aside .sidebar_cta .upper,
+body aside .sidebar_cta .upper.orange {
+  color: #fff;
+  background: #555b58 url("/wp-content/uploads/2016/07/wide-marquee-picture-1024x217.jpg") center / cover no-repeat;
+  background-blend-mode: multiply;
+}
+
 .design-system {
   background: var(--color-bg);
+
+  .cta {
+    align-items: flex-start;
+    padding: clamp(20px, 4vw, 40px);
+    text-align: left;
+
+    p {
+      margin-inline: 0;
+      opacity: 1;
+    }
+
+    .btn {
+      margin: 0;
+      padding: 12px 25px;
+      border: 0;
+      color: #202426;
+      background: var(--color-secondary);
+
+      &:hover:not(:disabled) {
+        transform: none;
+        color: #fff;
+        background: #a0440a;
+      }
+
+      &:focus-visible {
+        outline: 3px solid #fff;
+        outline-offset: 3px;
+      }
+    }
+  }
+
+  .feature {
+    padding: 20px;
+    border: 0;
+    background: var(--body-background-alt);
+
+    &:hover {
+      transform: none;
+    }
+  }
+
+  .callout--info {
+    --callout-bg: var(--body-background-alt);
+    --callout-fg: var(--color-text);
+
+    border-left-color: var(--color-secondary);
+  }
 }

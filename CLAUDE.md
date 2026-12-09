@@ -45,6 +45,23 @@ per package.json script. `devenv.yaml`/`devenv.nix`/`devenv.lock` are
 committed; `.devenv/` and `.bin/` (the jscpd binary `scripts/jscpd.js`
 installs) are not.
 
+### Content work
+
+Page copy is worked on through the shared tooling in `../bcn-tools` (client
+code `cm`); read `../bcn-tools/complete-marquees/AGENTS.md` first.
+
+- **One page per job:** finish, review and push one page before the next.
+- **The grade that counts** is
+  `../bcn-tools/scripts/grade-page.py --client cm <url>` (score 70, EEAT 65,
+  no FAIL). The in-repo grader below is its older twin: keep it for the fast
+  mechanical pre-commit pass, and when the two disagree fix the rule in
+  `../bcn-tools/complete-marquees/content_rules.py`.
+- **Review before live:** `.githooks/pre-push` refuses a push to `main` that
+  changes page content unless a fresh-agent review approved exactly that
+  change set: `../bcn-tools/scripts/review.py --repo "$(pwd)" --client cm`.
+- **Facts** come from `EEAT-CREDENTIALS.md`; the only phone number allowed in
+  copy is `01428 751 745`.
+
 ### Page grader
 
 `bun scripts/grade-pages.js` grades every gradeable page (mechanical checks
@@ -99,7 +116,7 @@ chobble-client/
 - **Where styles go:**
   - `css/theme.scss` — design-system `:root` token overrides (brand colours, fonts, font-size re-basing, radius). It is `@use`d last by the template's `design-system-bundle.scss`, so it wins the cascade.
   - `css/_*.scss` partials (e.g. `css/_home.scss`) — page/component styles, pulled into the bundle with `@use "..."` from `css/theme.scss`.
-- **Linking:** the compiled `/css/design-system-bundle.css` is linked in `<head>` by the block layouts (`_layouts/blocks-page.html`, `_layouts/home.html`). Add new client CSS through the SCSS bundle, not a new `<link>`.
+- **Linking:** `_includes/html-head-open.html` links `/css/design-system-bundle.css` once for both legacy and block layouts. Keep client styles in this bundle. Use square surfaces and a uniformly tinted marquee photo for enquiry panels, not gradients.
 - **Scope page styles** under the page's `<body>` class (e.g. `.home …`) so they don't leak.
 - **Root font-size gotcha:** the legacy WordPress theme sets `html { font-size: 62.5% }` (1rem = 10px). The design-system's rem font tokens are re-based ×1.6 in `theme.scss` to compensate — account for this when adding rem-based sizing.
 
