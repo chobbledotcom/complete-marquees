@@ -22,7 +22,7 @@
   "gitignore": true,
   "exitCode": 1,
   "minLines": 3,
-  "minTokens": 39,
+  "minTokens": 36,
   "path": [
     "scripts",
     "_includes",

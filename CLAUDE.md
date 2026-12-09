@@ -78,7 +78,7 @@ no FAILs, score >= 85, EEAT >= 70; fails closed without Jev), `--list-checks`.
 
 `.jscpd.json` scans maintained code (`scripts/`, `_includes/`, `_data/`,
 `css/`) and the markdown content dirs (`service-pages/`, `pages/`,
-`reviews/`) at `minTokens: 39` (the ratchet floor — `bun run cpd:ratchet`
+`reviews/`) at `minTokens: 36` (the ratchet floor — `bun run cpd:ratchet`
 fails if the threshold could be lowered). The WordPress-export layers are
 fenced out the same way CLAUDE.md fences the legacy `<style>` blocks:
 `_includes/head.html`, `_includes/site-header.html`, `_layouts/`,
