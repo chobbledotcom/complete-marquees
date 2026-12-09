@@ -1,12 +1,12 @@
 {% include "html-head-open.html" %}
-  <title>Complete Marquees - Marquee Hire Surrey, Hampshire, sussex</title>
-  <meta name="description" content="Complete Marquees, Marquees for Weddings, Parties, Festivals, Birthdays and Social Events in Surrey, Hampshire, West Sussex" />
+  <title>{{ meta_title | escape }}</title>
+  <meta name="description" content="{{ meta_description | escape }}" />
   {% include "canonical.html" %}
   {% include "og-meta-static.html" %}
-  <meta property="og:title" content="Complete Marquees - Marquee Hire Surrey, Hampshire, sussex" />
-  <meta property="og:description" content="Complete Marquees, Marquees for Weddings, Parties, Festivals, Birthdays and Social Events in Surrey, Hampshire, West Sussex" />
+  <meta property="og:title" content="{{ meta_title | escape }}" />
+  <meta property="og:description" content="{{ meta_description | escape }}" />
   <meta property="og:url" content="https://www.completemarquees.co.uk/" />
-  <meta property="article:modified_time" content="2026-04-04T16:20:39+00:00" />
+  <meta property="article:modified_time" content="{{ date_modified }}" />
   <meta property="og:image" content="https://www.completemarquees.co.uk/wp-content/uploads/2019/10/5828ft-1024x681.jpg" />
   <meta property="og:image:width" content="1024" />
   <meta property="og:image:height" content="681" />
@@ -19,7 +19,7 @@
         "@type": "WebPage",
         "@id": "https://www.completemarquees.co.uk/",
         "url": "https://www.completemarquees.co.uk/",
-        "name": "Complete Marquees - Marquee Hire Surrey, Hampshire, sussex",
+        "name": {{ meta_title | jsonify }},
         "isPartOf": {
           "@id": "https://www.completemarquees.co.uk/#website"
         },
@@ -34,8 +34,8 @@
         },
         "thumbnailUrl": "https://www.completemarquees.co.uk/wp-content/uploads/2019/10/5828ft-300x199.jpg",
         "datePublished": "2016-06-20T12:03:48+00:00",
-        "dateModified": "2026-04-04T16:20:39+00:00",
-        "description": "Complete Marquees, Marquees for Weddings, Parties, Festivals, Birthdays and Social Events in Surrey, Hampshire, West Sussex",
+        "dateModified": "{{ date_modified }}",
+        "description": {{ meta_description | jsonify }},
         "breadcrumb": {
           "@id": "https://www.completemarquees.co.uk/#breadcrumb"
         },

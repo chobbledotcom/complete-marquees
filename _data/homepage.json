@@ -1,7 +1,7 @@
 {
 	"hero": {
-		"title": "Marquee Hire Across Hampshire, Surrey , sussex – Weddings, Parties & Events",
-		"body": "Friendly, Family-Run Marquee Hire in Hampshire.\n            Complete Marquees is a family-run company based in Havant, near Southampton and Portsmouth. We provide professional marquee hire and event solutions across Surrey, Hampshire & West Sussex.",
+		"title": "Marquee hire in Hampshire, Surrey and West Sussex",
+		"body": "We're Joanne and David Morris. Our family has been putting up Capri marquees since 2002. From our base in Havant, we deliver the kit, put it up and come back to take it down.",
 		"primary_cta": { "url": "packages/", "label": "View Packages" },
 		"secondary_cta": { "url": "sizes-prices/", "label": "View Prices" }
 	},
@@ -10,8 +10,8 @@
 			"id": "wedding__marquees",
 			"image_src": "wp-content/themes/complete-marquees/img/wedding-1.jpg",
 			"image_alt": "Wedding Marquees",
-			"title": "Stunning Wedding Marquee Hire in Hampshire, Surrey & West Sussex",
-			"description": "Celebrate in style with wedding marquees in Hampshire & Surrey. Tailored designs, flooring, lighting, and furnishings included. Professional setup and removal ensure a seamless, unforgettable day.\n                Wedding specialist Book now!",
+			"title": "Wedding receptions",
+			"description": "Count seats for the meal first. If you want to keep the tables laid while the band plays, we can link a second Capri for dancing.",
 			"link_url": "wedding-marquees/",
 			"link_text": "Weddings"
 		},
@@ -19,8 +19,8 @@
 			"id": "party__marquees",
 			"image_src": "wp-content/themes/complete-marquees/img/party.jpg",
 			"image_alt": "Party Marquees",
-			"title": "Party Marquee Hire in Hampshire, Surrey & West Sussex",
-			"description": "Host the ultimate celebration with our party marquees in Hampshire, Surrey & West Sussex. Flexible sizes, weather-proof, fully customisable, with professional setup. Perfect for birthdays, anniversaries, garden parties, and family events.",
+			"title": "Garden parties",
+			"description": "Our smallest Capri fits 25 standing for drinks, or 20 seated. Tell us how much clear lawn you have and whether everyone needs a chair.",
 			"link_url": "party-marquees/",
 			"link_text": "Parties"
 		},
@@ -28,8 +28,8 @@
 			"id": "event__marquees",
 			"image_src": "wp-content/themes/complete-marquees/img/corporate.jpg",
 			"image_alt": "Corporate Event Marquees",
-			"title": "Event marquees in Hampshire, Surrey & West Sussex",
-			"description": "Host unforgettable events with our event marquees in Hampshire, Surrey & West Sussex. Flexible sizes, weather-proof, fully customisable, with professional setup and breakdown. Perfect for corporate events, parties, weddings, and family celebrations.",
+			"title": "Corporate events",
+			"description": "A staff lunch needs room for tables and chairs. For a talk, allow space for the stage as well. We'll work out the layout with you before you book.",
 			"link_url": "corporate-event-marquees/",
 			"link_text": "Events"
 		},
@@ -37,8 +37,8 @@
 			"id": "special__marquees",
 			"image_src": "wp-content/themes/complete-marquees/img/special.jpg",
 			"image_alt": "Special Event Marquees",
-			"title": "special events in Hampshire, Surrey & West Sussex",
-			"description": "Make your special events in Hampshire, Surrey & West Sussex unforgettable. Fully customisable event marquees, flexible sizes, weather-proof, with professional setup and breakdown—perfect for weddings, parties, corporate gatherings, and family celebrations.",
+			"title": "Fêtes and fundraisers",
+			"description": "A 6m Pagoda works on its own as a stall or at the entrance to a larger tent. If people will be coming and going all day, we can leave the sides open.",
 			"link_url": "special-events/",
 			"link_text": "Occasions"
 		}
