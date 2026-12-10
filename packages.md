@@ -65,9 +65,9 @@ blocks:
 
       > "Please pass on my thanks – the marquee looked incredible."
       >
-      > Jane, after a party, March 2024
+      > Jane, after her party
 
-      Judith, writing in April 2024, said the marquees "looked fantastic" and that "if we ever need a marquee again, we know where to call and will recommend you to all my family and friends." There are more like them on our [testimonials page](/client-testimonials/).
+      Judith wrote that the marquees "looked fantastic" and that "if we ever need a marquee again, we know where to call and will recommend you to all my family and friends." There are more like them on our [testimonials page](/client-testimonials/).
   - type: markdown
     content: |
       ## What the packages are used for

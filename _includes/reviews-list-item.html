@@ -1,0 +1,61 @@
+{%- comment -%}
+  Client override of the template's reviews-list-item.html.
+
+  Same markup as the template, with one addition: reviews carrying
+  `hide_date: true` in their frontmatter render without the month stamp.
+  The four signed letters in reviews/ have no verifiable dates (the 2024
+  frontmatter values were added during migration, not recovered from the
+  letters), so they display undated; cej1973's Google review keeps its
+  verified 29 May 2024 date.
+{%- endcomment -%}
+
+<li>
+  <div class="review-header">
+    {%- if review.data.rating and review.data.rating != "" -%}
+      <span class="rating" aria-label="{{ review.data.rating }} out of 5 stars">{{ review.data.rating | ratingToStars }}</span>
+    {%- endif -%}
+    {%- unless review.data.hide_date -%}
+      <span class="date">{{ review.page.date | date: "%b '%y" }}</span>
+    {%- endunless -%}
+  </div>
+  <span class="review">{{ review.content }}</span>
+  {%- if product_links and review.data.products.size > 0 -%}
+    <span class="products">
+      {{ review.data.products | linkList: collections.products }}
+    </span>
+  {%- endif -%}
+  <div class="author-info">
+    {%- if review.data.thumbnail -%}
+      <img
+        src="{{ review.data.thumbnail }}"
+        alt=""
+        class="reviewer-avatar"
+        width="80"
+        height="80"
+        eleventy:widths="40,80"
+        loading="lazy"
+      >
+    {%- elsif review.data.name -%}
+      <img
+        src="{{ review.data.name | reviewerAvatar }}"
+        alt=""
+        class="reviewer-avatar"
+        width="80"
+        height="80"
+        loading="lazy"
+      >
+    {%- endif -%}
+    <div class="author-details">
+      <span class="name">{{ review.data.name }}</span>
+      {%- if review.data.url -%}
+        {%- assign link_text = "View review" -%}
+        {%- if review.data.url contains "google.com" -%}
+          {%- assign link_text = "View on Google" -%}
+        {%- elsif review.data.url contains "facebook.com" -%}
+          {%- assign link_text = "View on Facebook" -%}
+        {%- endif -%}
+        <a href="{{ review.data.url }}" class="review-link" target="_blank" rel="nofollow">{{ link_text }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</li>
